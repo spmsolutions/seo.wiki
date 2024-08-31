@@ -1,4 +1,4 @@
-After deploying your Docusaurus site, you can take several steps to optimize it for search engine optimization (SEO). Here’s a checklist to help you improve your site’s SEO:
+After deploying your Docusaurus site, you can take several steps to optimize it for search engine optimization (SEO). Here’s a checklist:
 
 ### 1. **Optimize Meta Tags**
    - **Title Tags**: Ensure that each page has a unique and descriptive title. You can set default meta tags in `docusaurus.config.js`:
