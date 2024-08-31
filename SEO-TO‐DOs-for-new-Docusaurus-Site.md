@@ -45,7 +45,7 @@ After deploying your Docusaurus site, you can take several steps to optimize it 
      ```
 
 ### 2. **Create a Sitemap**
-   - **Enable Sitemap Generation**: Docusaurus can automatically generate a sitemap for your site. In your `docusaurus.config.js`, make sure the sitemap plugin is enabled:
+   - **Enable Sitemap (XML index) Generation**: Docusaurus can automatically generate a sitemap for your site. In your `docusaurus.config.js`, make sure the sitemap plugin is enabled:
 
      ```javascript
      module.exports = {
