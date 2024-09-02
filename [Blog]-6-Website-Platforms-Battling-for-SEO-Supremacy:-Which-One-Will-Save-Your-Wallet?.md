@@ -48,7 +48,7 @@ Let's face it - picking the right platform for your website can feel like a maze
 
 ## 4. Use Cases
 
-- **Docusaurus**: Perfect for documentation sites, technical blogs, or any content-heavy site that doesn't need fancy bells and whistles but needs to rank well.
+- **Docusaurus**: Perfect for documentation sites, technical blogs, landing pages, or any content-heavy site that doesn't need fancy bells and whistles but needs to rank well.
 
 - **WordPress**: Great for blogs, business sites, or e-commerce. It's the jack-of-all-trades in the website world, with enough SEO muscle to compete with the big boys.
 
@@ -112,7 +112,7 @@ The web development world is always evolving. Here are some trends to keep an ey
 
 Choosing the right platform is like picking the perfect pair of shoes - it needs to fit just right, be comfortable for the long haul, and not break the bank. Here's the lowdown:
 
-- **Go for Docusaurus** if you need a speedy, SEO-friendly site focused on content, especially for tech docs or developer blogs. It's budget-friendly if you're tech-savvy.
+- **Go for Docusaurus** if you need a speedy, SEO-friendly site focused on content, especially for landing pages, tech docs or developer blogs. It's budget-friendly if you're tech-savvy.
 
 - **Choose WordPress** if you want a fully customizable site with strong SEO potential and don't mind managing plugins and performance. It can be cost-effective but watch out for those premium add-ons.
 
