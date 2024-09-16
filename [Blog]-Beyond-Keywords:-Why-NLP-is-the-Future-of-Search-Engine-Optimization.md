@@ -10,13 +10,10 @@ So, what is NLP, really? At its most basic, it's a branch of artificial intellig
 
 For years, Google's search engine has been utilizing NLP, but the understanding of search queries has taken several giant leaps forward and is now at an all-time high, thanks to several well-known algorithms. Bidirectional Encoder Representations from Transformers, or BERT, and the Multitask Unified Model, or MUM, are two big hitters in Google's NLP toolbox. They allow the search engine—not just the searcher—to make contextual inferences, understand the semantics of language, and appreciate the "what" and "why" of a search query.
 
-### BERT: Revolutionizing Query Processing
+When it comes to searching for a topic, two's company and three's a crowd. So BERT and MUM—which are ken for understanding how humans connect and don't connect keywords—are not necessarily your best friends.
 
-BERT, introduced in 2019, revolutionized Google's query-processing system. As a word-level model, BERT empowers Google to truly understand not just the sentences but the full context that surrounds each word in a user's request. For example, if you type in the query "train to London," BERT—an algorithm that is fully bi-directional and which makes extensive use of neural networks—will help Google understand whether you're asking about train schedules, booking options, or the historical development of London's railway system.
+BERT (Bidirectional Encoder Representations from Transformers), introduced in 2019, revolutionized Google’s query-processing system. As a word-level model, BERT empowers Google to truly understand not just the sentences but the full context that surrounds each word in a user’s request. For example, if you type in the query “train to London,” BERT—an algorithm that is fully bi-directional and which makes extensive use of neural networks—will help Google understand whether you’re asking about train schedules, booking options, or the historical development of London’s railway system. Following BERT, another key algorithm in the Google search family tree is MUM (Multitask Unified Model). MUM was introduced in 2021, and it basically takes the next step in handling infinitely more complex search queries.
 
-### MUM: Taking Search Complexity to the Next Level
-
-Following BERT, another key algorithm in the Google search family tree is MUM (Multitask Unified Model). MUM was introduced in 2021, and it basically takes the next step in handling infinitely more complex search queries.
 
 ## The Importance of NLP in SEO
 
